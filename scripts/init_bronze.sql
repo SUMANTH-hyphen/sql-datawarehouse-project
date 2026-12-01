@@ -61,9 +61,45 @@ CREATE TABLE bronze.erp_px_cat_g1v2 (
 
 
 -- Load data into bronze layer
-LOAD DATA LOCAL INFILE 'C:\Users\2362501\Downloads\sql-data-warehouse-project-main\01_datasets\source_crm\cust_info.csv'
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_crm/cust_info.csv'
 INTO TABLE bronze.crm_cust_info
 FIELDS terminated by ','
 ENCLOSED by '"'
 LINES terminated by '\n'
 IGNORE 1 ROWS;
+
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_crm/prd_info.csv'
+INTO TABLE bronze.crm_prd_info
+FIELDS terminated by ','
+ENCLOSED by '"'
+LINES terminated by '\n'
+IGNORE 1 ROWS;
+
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_crm/sales_details.csv'
+INTO TABLE bronze.crm_sales_details
+FIELDS terminated by ','
+ENCLOSED by '"'
+LINES terminated by '\n'
+IGNORE 1 ROWS;
+
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_erp/CUST_AZ12.csv'
+INTO TABLE bronze.erp_cust_az12
+FIELDS terminated by ','
+ENCLOSED by '"'
+LINES terminated by '\n'
+IGNORE 1 ROWS;
+
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_erp/LOC_A101.csv'
+INTO TABLE bronze.erp_loc_a101
+FIELDS terminated by ','
+ENCLOSED by '"'
+LINES terminated by '\n'
+IGNORE 1 ROWS;
+
+LOAD DATA LOCAL INFILE 'C:/Users/Hukum/Documents/sql-datawarehouse-project/datasets/source_erp/PX_CAT_G1V2.csv'
+INTO TABLE bronze.erp_px_cat_g1v2
+FIELDS terminated by ','
+ENCLOSED by '"'
+LINES terminated by '\n'
+IGNORE 1 ROWS;
+
